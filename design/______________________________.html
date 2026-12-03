@@ -1,0 +1,465 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>หน้าสรุปรายรับรายจ่าย (มือถือ) — สยามฟีดแอนด์ฟู้ด</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="dc8dada205e252ea===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-red': '#C81E1E',
+        'brand-yellow': '#FACC15',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#A1000C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C81E1E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#785A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDC425',
+        'light-on-secondary-container': '#3F2E00',
+        'light-tertiary': '#00508B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0069B3',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#281715',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#F2D3CF',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0EE',
+        'light-surface-container': '#FFE9E6',
+        'light-surface-container-high': '#FFE2DE',
+        'light-surface-container-highest': '#FBDCD8',
+        'light-on-surface': '#281715',
+        'light-surface-variant': '#FFDAD6',
+        'light-on-surface-variant': '#5C403C',
+        'light-outline': '#906F6B',
+        'light-outline-variant': '#E5BDB8',
+        'light-inverse-surface': '#3F2C29',
+        'light-inverse-on-surface': '#FFEDEA',
+        'light-inverse-primary': '#FFB4AB',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB4AB',
+        'dark-on-primary': '#690005',
+        'dark-primary-container': '#C81E1E',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFCA45',
+        'dark-on-secondary': '#3F2E00',
+        'dark-secondary-container': '#E4AE00',
+        'dark-on-secondary-container': '#251A00',
+        'dark-tertiary': '#A0CAFF',
+        'dark-on-tertiary': '#003259',
+        'dark-tertiary-container': '#0069B3',
+        'dark-on-tertiary-container': '#FFFFFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1F0F0E',
+        'dark-on-background': '#FBDCD8',
+        'dark-surface': '#1F0F0E',
+        'dark-surface-dim': '#1F0F0E',
+        'dark-surface-bright': '#483432',
+        'dark-surface-container-lowest': '#190A09',
+        'dark-surface-container-low': '#281715',
+        'dark-surface-container': '#2C1B19',
+        'dark-surface-container-high': '#382523',
+        'dark-surface-container-highest': '#43302E',
+        'dark-on-surface': '#FBDCD8',
+        'dark-surface-variant': '#5C403C',
+        'dark-on-surface-variant': '#E5BDB8',
+        'dark-outline': '#AC8884',
+        'dark-outline-variant': '#5C403C',
+        'dark-inverse-surface': '#FBDCD8',
+        'dark-inverse-on-surface': '#3F2C29',
+        'dark-inverse-primary': '#BC1317',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Prompt"', 'sans-serif'],
+        'headline': ['"Prompt"', 'sans-serif'],
+        'title': ['"Noto Sans Thai"', 'sans-serif'],
+        'body': ['"Noto Sans Thai"', 'sans-serif'],
+        'label': ['"Noto Sans Thai"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&amp;family=Prompt:wght@500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-screen flex flex-col pb-24">
+    <!-- Mobile Header -->
+    <header class="sticky top-0 z-30 w-full bg-light-primary text-light-on-primary border-b-4 border-brand-yellow px-gutter-md py-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUqZuLqrsPmwOsXJ4W1jj8PoIKb8JV5wXm7s-kb29YtLhERgs0D0Rst1bU5GGrKV5DnuNtgVfdIq36X9Dh8OahQV0rUG6Hhoez9X1P-ViV_zNAyKvAYOEv90bsvU2uZdlAYbKtdJsKn01TB5N_T8wruzQpUCg9C3NHMsKOEA4R05tumvWgtgGWhffC9gzIUJ4aixm_-jMDE0N0l88B5XzWPLl9R8wxD1h8JiH1OejPy76k21JORy1Ow_qt" alt="ไก่นำโชค" class="w-9 h-9 rounded-full object-cover border-2 border-brand-yellow bg-light-surface-container-lowest shrink-0" data-stitch-original-src="ffbea41d79140586===../../uploads/logo1-4aa952.jpg">
+        <div class="min-w-0">
+          <p class="font-headline text-title-md text-light-on-primary truncate" data-design-text-token="title-md">สยามฟีดแอนด์ฟู้ด</p>
+          <p class="font-mono text-mono-sm text-brand-yellow truncate" data-design-text-token="mono-sm">cmii-project</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-1 p-0.5 rounded bg-light-primary-container border border-brand-yellow shrink-0">
+        <button type="button" onclick="setMLang(&#39;th&#39;)" data-mlang="th" class="px-1.5 py-0.5 rounded-sm font-label text-label-sm bg-light-secondary-container text-light-on-secondary-container">ไทย</button>
+        <button type="button" onclick="setMLang(&#39;en&#39;)" data-mlang="en" class="px-1.5 py-0.5 rounded-sm font-label text-label-sm text-light-on-primary">EN</button>
+        <button type="button" onclick="setMLang(&#39;my&#39;)" data-mlang="my" class="px-1.5 py-0.5 rounded-sm font-label text-label-sm text-light-on-primary">MY</button>
+      </div>
+    </header>
+
+    <!-- Mobile Product-by-Product Visual Menu Bar -->
+    <nav aria-label="แถบเมนูแยกรายโปรดักซ์" class="w-full bg-light-surface-container-low border-b border-light-outline-variant px-gutter-md py-2.5 flex items-center gap-gutter-xs overflow-x-auto">
+      <div id="m-product-menu-bar" class="flex items-center gap-gutter-xs">
+        <button type="button" onclick="selectMProduct(&#39;all&#39;)" data-mproduct="all" class="flex items-center gap-2 px-2.5 py-1.5 rounded-lg border-2 border-light-primary bg-light-primary text-light-on-primary text-left shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUqZuLqrsPmwOsXJ4W1jj8PoIKb8JV5wXm7s-kb29YtLhERgs0D0Rst1bU5GGrKV5DnuNtgVfdIq36X9Dh8OahQV0rUG6Hhoez9X1P-ViV_zNAyKvAYOEv90bsvU2uZdlAYbKtdJsKn01TB5N_T8wruzQpUCg9C3NHMsKOEA4R05tumvWgtgGWhffC9gzIUJ4aixm_-jMDE0N0l88B5XzWPLl9R8wxD1h8JiH1OejPy76k21JORy1Ow_qt" alt="ทั้งหมด" class="w-8 h-8 rounded object-cover bg-light-surface-container-lowest" data-stitch-original-src="ffbea41d79140586===../../uploads/logo1-4aa952.jpg">
+          <div>
+            <p class="font-label text-label-sm">ทั้งหมด</p>
+            <p class="font-mono text-mono-sm opacity-90">ทุกสินค้า</p>
+          </div>
+        </button>
+        <button type="button" onclick="selectMProduct(&#39;ขายชิ้นส่วนไก่สด (อก/สันใน/น่อง)&#39;)" data-mproduct="ขายชิ้นส่วนไก่สด (อก/สันใน/น่อง)" class="flex items-center gap-2 px-2.5 py-1.5 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface text-left shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDdYFKlzehTF8yrjWYrvAUa7azzjYbjy5gWhehjVeCfBsJZqtq4iqtLKuTxGSvD3F3IsOW7AWf_HEyBmnVPtf1NYhscbJr98klD0-TcXB2YfUVpc3Ce5ay8MGv7NhhpUoXxJWX21GZIRDzHUkoaMa-Jl9SZI7NhWAZ-bo3R9TeyrEmjZ2VcBOhYTdOrrDfSQMlUQZook40lzUHNDyHBBzjxJqywiD7uyaibBQQI3TD2so6FxjHz8esWnrLT" alt="อก สันใน สะโพก" class="w-8 h-8 rounded object-cover" data-stitch-original-src="69460802d6af7824===../../uploads/product-3_0-1eb89d.jpg">
+          <div>
+            <p class="font-label text-label-sm">อก / สะโพก</p>
+            <p class="font-mono text-mono-sm text-light-primary">฿74–93/กก.</p>
+          </div>
+        </button>
+        <button type="button" onclick="selectMProduct(&#39;ขายปีกไก่ (ปีกเต็ม/ปีกกลาง/ปีกบน)&#39;)" data-mproduct="ขายปีกไก่ (ปีกเต็ม/ปีกกลาง/ปีกบน)" class="flex items-center gap-2 px-2.5 py-1.5 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface text-left shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrArWCt4UmhuWfVgzz7ZvQJlnzbjkAgw8XBlRndwvQtgpEe1X6ArbUxoWcG4kI_GkN6_mayZSyLC7jip-FpoxB8fPCHl5jD4lc7ituCoozRiiXcG--N7WI06zwdJjIRS899u8XNVet8a7unrWBHZ2BHYalqxnswUlyFBt6nu-p1klo0V8ufEZUw0XcbcYpwrS84r2yDvHaOulSt7KEp0nCZmgDUqITrR8srZNsI0W0DYW9fybjAkEvDwpKkf" alt="ปีกไก่" class="w-8 h-8 rounded object-cover" data-stitch-original-src="8d19a1b1a9b95215===../../uploads/product-6_0-a947fe.jpg">
+          <div>
+            <p class="font-label text-label-sm">ปีกไก่</p>
+            <p class="font-mono text-mono-sm text-light-primary">฿79–123/กก.</p>
+          </div>
+        </button>
+        <button type="button" onclick="selectMProduct(&#39;ขายไก่ย่างเขาสวนกวาง&#39;)" data-mproduct="ขายไก่ย่างเขาสวนกวาง" class="flex items-center gap-2 px-2.5 py-1.5 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface text-left shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCmAyRKOVrA--MYJE3AxySpb5dIBBfJ4cb7HvfohwecW60rMzKA7so23oEmJVCC1rPgwcEtIMQVp37S1RcttYNAsO1IIZ8hWSsZS94YUTm9pDX7B4WegdXQX8DgmIQkz3H3Jj8Qs2P4Plwuc6pAQSCNZtLmMmsQ-aWBNh9qUBmU5-PJx8_z-jHozz5nGM-pXlRJ07i58xHKV2Rqg9U_uZKNzDOHJnTNOHO5yr2Qc6kAXx_aXnQb2sFtlCy4" alt="ไก่ย่างเขาสวนกวาง" class="w-8 h-8 rounded object-cover" data-stitch-original-src="698f0a41b555a92b===../../uploads/product-4_0-1e0c7e.jpg">
+          <div>
+            <p class="font-label text-label-sm">ไก่ย่าง</p>
+            <p class="font-mono text-mono-sm text-light-primary">฿80–120/ตัว</p>
+          </div>
+        </button>
+        <button type="button" onclick="selectMProduct(&#39;ขายไก่ขุนไหว้เจ้าแช่แข็ง&#39;)" data-mproduct="ขายไก่ขุนไหว้เจ้าแช่แข็ง" class="flex items-center gap-2 px-2.5 py-1.5 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface text-left shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCCfD3mYaJ5LqgbOdlSpBzVIHhBrGCZVQFnnSMEfensRV3P9CsZnixOlSlOBRjEWBxowXYhMDaLhm9NzF9UcoQzgDpzqn_C1wcxxtF7wSJnPPawlfkkLfKv_tq0q5eB98z30KEk1o9vMqmZSQT0P7DT8JTpAmHN-f2LaQ_no0NqpCn2oWjeCx-tMzpvTT6TBltzCpUAOkJIoCOe6vyThmZWj7wDkPJfG4SNNeCF7JrgHm6c3M0YwIG4st9-" alt="ไก่ขุนไหว้เจ้า" class="w-8 h-8 rounded object-cover" data-stitch-original-src="9a32458040b35bcc===../../uploads/product-1_0-303b22.jpg">
+          <div>
+            <p class="font-label text-label-sm">ไก่ขุนไหว้เจ้า</p>
+            <p class="font-mono text-mono-sm text-light-primary">฿85/กก.</p>
+          </div>
+        </button>
+        <button type="button" onclick="selectMProduct(&#39;ขายโครงไก่/ขาซี/เครื่องใน&#39;)" data-mproduct="ขายโครงไก่/ขาซี/เครื่องใน" class="flex items-center gap-2 px-2.5 py-1.5 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface text-left shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAUD9Sh3UnJOUi5czQST_DFJ4yvBIRtXcFV0kiLgcGIg37RY8SECaWOOhEyx_FStg77lvlX2Sx8bo2SQxitynJIfeWTlxOP52ITJjN5DN3mvdsqWYbXHcNk1wiJ8FhLgXDjPZZgjBOX9XvgUg13cgiKX6kD-xF03NqFTcBqtX7Q6JPEKbcdMgD9IrDzGT7FWhQqxH8qSR9z6cO7lv86-RTy787Jo5PC8szPHX83gS_eFV1owp-iSFDevVxP" alt="เครื่องใน โครง" class="w-8 h-8 rounded object-cover" data-stitch-original-src="d5c8e8e245b25ae6===../../uploads/product-2_0-8fcce7.jpg">
+          <div>
+            <p class="font-label text-label-sm">เครื่องใน/โครง</p>
+            <p class="font-mono text-mono-sm text-light-primary">฿20–65/กก.</p>
+          </div>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Main Mobile Content -->
+    <main class="flex-1 px-gutter-md py-gutter-md flex flex-col gap-gutter-md">
+      <!-- Net Profit Hero Card -->
+      <section class="rounded-lg bg-light-primary-container text-light-on-primary p-gutter-lg flex flex-col gap-gutter-sm border-b-4 border-brand-yellow">
+        <div class="flex items-center justify-between">
+          <span class="font-label text-label-md text-light-on-primary-container" data-design-text-token="label-md">กำไรสุทธิเดือนนี้</span>
+          <span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">เดือนปัจจุบัน</span>
+        </div>
+        <p id="m-net-profit" class="font-headline text-display-lg-mobile text-brand-yellow tabular-nums" data-design-text-token="display-lg-mobile">+฿146,800.00</p>
+        <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs border-t border-light-primary">
+          <div>
+            <p class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">รายรับเดือนนี้</p>
+            <p id="m-month-inc" class="font-label text-label-lg text-light-on-primary tabular-nums" data-design-text-token="label-lg">+฿209,800</p>
+          </div>
+          <div>
+            <p class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">รายจ่ายเดือนนี้</p>
+            <p id="m-month-exp" class="font-label text-label-lg text-light-on-primary tabular-nums" data-design-text-token="label-lg">-฿63,000</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Today Summary Row -->
+      <section class="grid grid-cols-2 gap-gutter-sm">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">รายรับวันนี้</span>
+          <p id="m-today-inc" class="font-headline text-headline-sm text-success tabular-nums" data-design-text-token="headline-sm">+฿42,500</p>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">รายจ่ายวันนี้</span>
+          <p id="m-today-exp" class="font-headline text-headline-sm text-light-error tabular-nums" data-design-text-token="headline-sm">-฿4,800</p>
+        </article>
+      </section>
+
+      <!-- 7-Day Bar Chart Mobile -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">กราฟรายรับ-รายจ่าย 7 วัน</h2>
+          <div class="flex items-center gap-gutter-sm text-label-sm">
+            <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-success"></span>รับ</span>
+            <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-light-primary"></span>จ่าย</span>
+          </div>
+        </div>
+        <div id="m-chart-7days" class="pt-gutter-sm"></div>
+      </section>
+
+      <!-- Quick Add Form Mobile -->
+      <section id="m-add-section" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm">
+        <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">เพิ่มรายการด่วน</h2>
+        <form onsubmit="handleMobileAdd(event)" class="flex flex-col gap-gutter-sm">
+          <div class="grid grid-cols-2 gap-gutter-xs p-1 rounded-md bg-light-surface-container-low">
+            <button type="button" id="m-btn-inc" onclick="setMType(&#39;income&#39;)" class="py-1.5 rounded-sm font-label text-label-md bg-success text-on-success">รายรับ (+)</button>
+            <button type="button" id="m-btn-exp" onclick="setMType(&#39;expense&#39;)" class="py-1.5 rounded-sm font-label text-label-md text-light-on-surface-variant">รายจ่าย (-)</button>
+          </div>
+          <input type="hidden" id="m-type" value="income">
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <input id="m-date" type="date" required class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-body-sm tabular-nums">
+            <input id="m-amount" type="number" step="0.01" min="0.01" placeholder="จำนวนเงิน (฿)" required class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-body-sm tabular-nums">
+          </div>
+          <select id="m-category" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-body-sm">
+            <option value="ขายชิ้นส่วนไก่สด (อก/สันใน/น่อง)">ขายชิ้นส่วนไก่สด (อก/สันใน/น่อง)</option>
+            <option value="ขายปีกไก่ (ปีกเต็ม/ปีกกลาง/ปีกบน)">ขายปีกไก่ (ปีกเต็ม/ปีกกลาง/ปีกบน)</option>
+            <option value="ขายไก่ย่างเขาสวนกวาง">ขายไก่ย่างเขาสวนกวาง</option>
+            <option value="ขายไก่ขุนไหว้เจ้าแช่แข็ง">ขายไก่ขุนไหว้เจ้าแช่แข็ง</option>
+            <option value="ขายโครงไก่/ขาซี/เครื่องใน">ขายโครงไก่/ขาซี/เครื่องใน</option>
+            <option value="ซื้อวัตถุดิบไก่สด/ไก่ชำแหละ">ซื้อวัตถุดิบไก่สด/ไก่ชำแหละ</option>
+            <option value="ค่าขนส่งรถห้องเย็น">ค่าขนส่งรถห้องเย็น</option>
+          </select>
+          <input id="m-note" type="text" placeholder="โน้ตเพิ่มเติม..." class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-body-sm">
+          <button type="submit" class="w-full py-2.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg">
+            <span data-design-text-token="label-lg">บันทึกรายการ</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- Recent List Mobile -->
+      <section class="flex flex-col gap-gutter-sm">
+        <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">รายการล่าสุด</h2>
+        <div id="m-tx-list" class="flex flex-col gap-gutter-xs"></div>
+      </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="mt-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-sm py-2 grid grid-cols-4 gap-1">
+      <a href="../dashboard-mobile/MobileSummary.html" class="flex flex-col items-center justify-center gap-0.5 text-light-primary">
+        <span class="material-symbols-outlined text-title-md">dashboard</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">หน้าสรุป</span>
+      </a>
+      <a href="../order/ProductOrder.html" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-md">shopping_cart</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">สั่งซื้อ</span>
+      </a>
+      <a href="../quotation/CustomerQuotation.html" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-md">request_quote</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">ใบเสนอราคา</span>
+      </a>
+      <a href="../sign-in/SignInGmail.html" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-md">cloud_sync</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Gmail</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'sff_transactions_v1';
+    function safeGet(k, fb) { try { const r = localStorage.getItem(k); return r ? JSON.parse(r) : fb; } catch (e) { return fb; } }
+    function safeSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+    function isoOffset(d) { const dt = new Date(); dt.setDate(dt.getDate() + d); return dt.toISOString().slice(0, 10); }
+    function fmt(n) { return '฿' + Number(n).toLocaleString('th-TH', { maximumFractionDigits: 0 }); }
+
+    function setMType(t) {
+      document.getElementById('m-type').value = t;
+      document.getElementById('m-btn-inc').className = t === 'income' ? 'py-1.5 rounded-sm font-label text-label-md bg-success text-on-success' : 'py-1.5 rounded-sm font-label text-label-md text-light-on-surface-variant';
+      document.getElementById('m-btn-exp').className = t === 'expense' ? 'py-1.5 rounded-sm font-label text-label-md bg-light-primary text-light-on-primary' : 'py-1.5 rounded-sm font-label text-label-md text-light-on-surface-variant';
+    }
+
+    function getList() {
+      const saved = safeGet(STORAGE_KEY, null);
+      if (saved && Array.isArray(saved) && saved.length > 0) return saved;
+      const seed = [
+        { id: 'tx-1', date: isoOffset(0), type: 'income', category: 'ขายชิ้นส่วนไก่สด (อก/สันใน/น่อง)', amount: 42500, note: 'ส่งรอบเช้า GO WHOLESALE' },
+        { id: 'tx-2', date: isoOffset(0), type: 'expense', category: 'ค่าขนส่งรถห้องเย็น', amount: 4800, note: 'ค่าน้ำมันรถห้องเย็น' },
+        { id: 'tx-3', date: isoOffset(-1), type: 'income', category: 'ขายปีกไก่ (ปีกเต็ม/ปีกกลาง/ปีกบน)', amount: 36900, note: 'ปีกกลาง 5KG/ถุง' },
+        { id: 'tx-4', date: isoOffset(-2), type: 'income', category: 'ขายไก่ย่างเขาสวนกวาง', amount: 28400, note: 'ไซส์ 7 ส่งตลาด' },
+        { id: 'tx-5', date: isoOffset(-3), type: 'expense', category: 'ค่าบรรจุภัณฑ์/ถุง 5 กก.', amount: 6200, note: 'ถุงแพ็ค 5KG' }
+      ];
+      safeSet(STORAGE_KEY, seed);
+      return seed;
+    }
+
+    function handleMobileAdd(e) {
+      e.preventDefault();
+      const list = getList();
+      list.unshift({
+        id: 'tx-' + Date.now(),
+        date: document.getElementById('m-date').value,
+        type: document.getElementById('m-type').value,
+        category: document.getElementById('m-category').value,
+        amount: parseFloat(document.getElementById('m-amount').value),
+        note: document.getElementById('m-note').value.trim() || '-'
+      });
+      safeSet(STORAGE_KEY, list);
+      document.getElementById('m-amount').value = '';
+      document.getElementById('m-note').value = '';
+      renderMobile();
+    }
+
+    let selectedMProduct = 'all';
+
+    function selectMProduct(prod) {
+      selectedMProduct = prod;
+      document.querySelectorAll('#m-product-menu-bar button').forEach(btn => {
+        const isActive = btn.getAttribute('data-mproduct') === prod;
+        btn.className = isActive
+          ? 'flex items-center gap-2 px-2.5 py-1.5 rounded-lg border-2 border-light-primary bg-light-primary text-light-on-primary text-left shrink-0'
+          : 'flex items-center gap-2 px-2.5 py-1.5 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface text-left shrink-0';
+        const priceEl = btn.querySelector('p:last-child');
+        if (priceEl) {
+          priceEl.className = isActive
+            ? 'font-mono text-mono-sm opacity-90'
+            : 'font-mono text-mono-sm text-light-primary';
+        }
+      });
+      if (prod !== 'all') {
+        setMType('income');
+        const sel = document.getElementById('m-category');
+        if (sel) sel.value = prod;
+      }
+      renderMobile();
+    }
+
+    function renderMobile() {
+      const allList = getList();
+      const list = selectedMProduct === 'all' ? allList : allList.filter(t => t.category === selectedMProduct);
+      const today = isoOffset(0);
+      const month = today.slice(0, 7);
+      let ti = 0, te = 0, mi = 0, me = 0;
+      list.forEach(t => {
+        const a = Number(t.amount) || 0;
+        if (t.date === today) { if (t.type === 'income') ti += a; else te += a; }
+        if (t.date && t.date.startsWith(month)) { if (t.type === 'income') mi += a; else me += a; }
+      });
+      const net = mi - me;
+      document.getElementById('m-net-profit').textContent = (net >= 0 ? '+' : '-') + fmt(Math.abs(net));
+      document.getElementById('m-month-inc').textContent = '+' + fmt(mi);
+      document.getElementById('m-month-exp').textContent = '-' + fmt(me);
+      document.getElementById('m-today-inc').textContent = '+' + fmt(ti);
+      document.getElementById('m-today-exp').textContent = '-' + fmt(te);
+
+      const days = [];
+      for (let i = 6; i >= 0; i--) {
+        const iso = isoOffset(-i);
+        const dt = new Date(iso + 'T00:00:00');
+        days.push({ iso, label: dt.getDate() + '/' + (dt.getMonth() + 1), inc: 0, exp: 0 });
+      }
+      list.forEach(t => {
+        const f = days.find(d => d.iso === t.date);
+        if (f) { if (t.type === 'income') f.inc += Number(t.amount) || 0; else f.exp += Number(t.amount) || 0; }
+      });
+      const max = Math.max(1000, ...days.flatMap(d => [d.inc, d.exp]));
+      document.getElementById('m-chart-7days').innerHTML = `
+        <div class="grid grid-cols-7 gap-1 items-end h-32 border-b border-light-outline-variant pb-1">
+          ${days.map(d => `
+            <div class="flex flex-col items-center justify-end h-full gap-1">
+              <div class="flex items-end gap-0.5 h-24">
+                <div class="w-2 rounded-t-sm bg-success" style="height:${d.inc > 0 ? Math.max(6, Math.round(d.inc / max * 100)) : 2}%"></div>
+                <div class="w-2 rounded-t-sm bg-light-primary" style="height:${d.exp > 0 ? Math.max(6, Math.round(d.exp / max * 100)) : 2}%"></div>
+              </div>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">${d.label}</span>
+            </div>
+          `).join('')}
+        </div>
+      `;
+
+      document.getElementById('m-tx-list').innerHTML = list.slice(0, 6).map(t => `
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-3 flex items-center justify-between gap-2">
+          <div class="min-w-0">
+            <p class="font-label text-label-md text-light-on-surface truncate">${t.category}</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant truncate">${t.date} • ${t.note || '-'}</p>
+          </div>
+          <span class="font-label text-label-lg tabular-nums whitespace-nowrap ${t.type === 'income' ? 'text-success' : 'text-light-error'}">
+            ${t.type === 'income' ? '+' : '-'}${fmt(t.amount)}
+          </span>
+        </div>
+      `).join('');
+    }
+
+    function setMLang(lang) {
+      safeSet('sff_lang_v1', lang);
+      document.querySelectorAll('[data-mlang]').forEach(b => {
+        b.className = b.getAttribute('data-mlang') === lang
+          ? 'px-1.5 py-0.5 rounded-sm font-label text-label-sm bg-light-secondary-container text-light-on-secondary-container'
+          : 'px-1.5 py-0.5 rounded-sm font-label text-label-sm text-light-on-primary';
+      });
+    }
+
+    document.getElementById('m-date').value = isoOffset(0);
+    setMLang(safeGet('sff_lang_v1', 'th'));
+    renderMobile();
+  </script>
+
+
+</body></html>

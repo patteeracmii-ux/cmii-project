@@ -1,0 +1,6 @@
+{
+  "name": "Siam Feed & Food — บัญชีรายรับรายจ่าย ไก่นำโชค",
+  "description": "ระบบบัญชีรายรับ-รายจ่าย สั่งซื้อสินค้าเนื้อไก่สด และสร้างใบเสนอราคาสำหรับ บริษัท สยามฟีดแอนด์ฟู้ด จำกัด (ไก่นำโชค)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

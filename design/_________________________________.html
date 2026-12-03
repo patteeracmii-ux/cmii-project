@@ -1,0 +1,831 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>หน้าสรุปรายรับรายจ่าย — บริษัท สยามฟีดแอนด์ฟู้ด จำกัด</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="dc8dada205e252ea===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-red': '#C81E1E',
+        'brand-yellow': '#FACC15',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#A1000C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C81E1E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#785A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDC425',
+        'light-on-secondary-container': '#3F2E00',
+        'light-tertiary': '#00508B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0069B3',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#281715',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#F2D3CF',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0EE',
+        'light-surface-container': '#FFE9E6',
+        'light-surface-container-high': '#FFE2DE',
+        'light-surface-container-highest': '#FBDCD8',
+        'light-on-surface': '#281715',
+        'light-surface-variant': '#FFDAD6',
+        'light-on-surface-variant': '#5C403C',
+        'light-outline': '#906F6B',
+        'light-outline-variant': '#E5BDB8',
+        'light-inverse-surface': '#3F2C29',
+        'light-inverse-on-surface': '#FFEDEA',
+        'light-inverse-primary': '#FFB4AB',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB4AB',
+        'dark-on-primary': '#690005',
+        'dark-primary-container': '#C81E1E',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFCA45',
+        'dark-on-secondary': '#3F2E00',
+        'dark-secondary-container': '#E4AE00',
+        'dark-on-secondary-container': '#251A00',
+        'dark-tertiary': '#A0CAFF',
+        'dark-on-tertiary': '#003259',
+        'dark-tertiary-container': '#0069B3',
+        'dark-on-tertiary-container': '#FFFFFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1F0F0E',
+        'dark-on-background': '#FBDCD8',
+        'dark-surface': '#1F0F0E',
+        'dark-surface-dim': '#1F0F0E',
+        'dark-surface-bright': '#483432',
+        'dark-surface-container-lowest': '#190A09',
+        'dark-surface-container-low': '#281715',
+        'dark-surface-container': '#2C1B19',
+        'dark-surface-container-high': '#382523',
+        'dark-surface-container-highest': '#43302E',
+        'dark-on-surface': '#FBDCD8',
+        'dark-surface-variant': '#5C403C',
+        'dark-on-surface-variant': '#E5BDB8',
+        'dark-outline': '#AC8884',
+        'dark-outline-variant': '#5C403C',
+        'dark-inverse-surface': '#FBDCD8',
+        'dark-inverse-on-surface': '#3F2C29',
+        'dark-inverse-primary': '#BC1317',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Prompt"', 'sans-serif'],
+        'headline': ['"Prompt"', 'sans-serif'],
+        'title': ['"Noto Sans Thai"', 'sans-serif'],
+        'body': ['"Noto Sans Thai"', 'sans-serif'],
+        'label': ['"Noto Sans Thai"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&amp;family=Prompt:wght@500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-screen flex flex-col">
+    <!-- Top App Shell Header -->
+    <header class="sticky top-0 z-30 w-full bg-light-primary text-light-on-primary border-b-4 border-brand-yellow">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg py-3 flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUqZuLqrsPmwOsXJ4W1jj8PoIKb8JV5wXm7s-kb29YtLhERgs0D0Rst1bU5GGrKV5DnuNtgVfdIq36X9Dh8OahQV0rUG6Hhoez9X1P-ViV_zNAyKvAYOEv90bsvU2uZdlAYbKtdJsKn01TB5N_T8wruzQpUCg9C3NHMsKOEA4R05tumvWgtgGWhffC9gzIUJ4aixm_-jMDE0N0l88B5XzWPLl9R8wxD1h8JiH1OejPy76k21JORy1Ow_qt" alt="โลโก้ไก่นำโชค" class="w-11 h-11 rounded-full object-cover border-2 border-brand-yellow bg-light-surface-container-lowest" data-stitch-original-src="ffbea41d79140586===../../uploads/logo1-4aa952.jpg">
+          <div>
+            <h1 class="font-headline text-headline-sm text-light-on-primary" data-i18n="companyName" data-design-text-token="headline-sm">บริษัท สยามฟีดแอนด์ฟู้ด จำกัด</h1>
+            <p class="font-body text-body-sm text-light-on-primary-container text-balance" data-i18n="appSubtitle" data-design-text-token="body-sm">บัญชีรายรับ-รายจ่าย ไก่นำโชค</p>
+          </div>
+        </div>
+
+        <nav aria-label="เมนูหลัก" class="flex flex-wrap items-center gap-gutter-xs">
+          <a href="../dashboard/SummaryDashboard.html" class="px-gutter-md py-1.5 rounded-md font-label text-label-md bg-light-secondary-container text-light-on-secondary-container" data-i18n="navSummary">หน้าสรุป</a>
+          <a href="../order/ProductOrder.html" class="px-gutter-md py-1.5 rounded-md font-label text-label-md text-light-on-primary hover:bg-light-primary-container transition-colors" data-i18n="navOrder">เลือกซื้อสินค้า</a>
+          <a href="../quotation/CustomerQuotation.html" class="px-gutter-md py-1.5 rounded-md font-label text-label-md text-light-on-primary hover:bg-light-primary-container transition-colors" data-i18n="navQuote">ใบเสนอราคา</a>
+          <a href="../sign-in/SignInGmail.html" class="px-gutter-md py-1.5 rounded-md font-label text-label-md text-light-on-primary hover:bg-light-primary-container transition-colors" data-i18n="navGmail">บัญชี Gmail</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- Firebase + Gmail Badge -->
+          <div class="hidden xl:flex items-center gap-gutter-sm px-gutter-md py-1.5 rounded-full bg-light-primary-container border border-brand-yellow">
+            <span class="material-symbols-outlined text-body-md text-brand-yellow" aria-hidden="true">cloud_sync</span>
+            <span id="header-user-email" class="font-body text-body-sm text-light-on-primary" data-design-text-token="body-sm">siamfeedandfood@gmail.com</span>
+            <span class="font-mono text-mono-sm px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container" data-design-text-token="mono-sm">cmii-project</span>
+          </div>
+
+          <!-- Language Switcher -->
+          <div class="flex items-center gap-1 p-1 rounded-md bg-light-primary-container border border-brand-yellow" role="group" aria-label="เปลี่ยนภาษา">
+            <button type="button" onclick="setDashLang(&#39;th&#39;)" data-dlang="th" class="px-2 py-1 rounded-sm font-label text-label-sm bg-light-secondary-container text-light-on-secondary-container">ไทย</button>
+            <button type="button" onclick="setDashLang(&#39;en&#39;)" data-dlang="en" class="px-2 py-1 rounded-sm font-label text-label-sm text-light-on-primary">EN</button>
+            <button type="button" onclick="setDashLang(&#39;my&#39;)" data-dlang="my" class="px-2 py-1 rounded-sm font-label text-label-sm text-light-on-primary">မြန်မာ</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Product-by-Product Visual Menu Bar -->
+    <nav aria-label="แถบเมนูแยกรายโปรดักซ์" class="w-full bg-light-surface-container-low border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg py-3 flex flex-col gap-gutter-xs">
+        <div class="flex items-center justify-between">
+          <span class="font-label text-label-md text-light-on-surface-variant flex items-center gap-gutter-xs" data-design-text-token="label-md">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">inventory_2</span>
+            <span>เลือกดูตามสินค้า (ราคาอ้างอิงตามประกาศขาย)</span>
+          </span>
+        </div>
+        <div id="product-menu-bar" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-gutter-sm">
+          <button type="button" onclick="selectProduct(&#39;all&#39;)" data-product="all" class="flex items-center gap-gutter-sm p-2 rounded-lg border-2 border-light-primary bg-light-primary text-light-on-primary text-left transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUqZuLqrsPmwOsXJ4W1jj8PoIKb8JV5wXm7s-kb29YtLhERgs0D0Rst1bU5GGrKV5DnuNtgVfdIq36X9Dh8OahQV0rUG6Hhoez9X1P-ViV_zNAyKvAYOEv90bsvU2uZdlAYbKtdJsKn01TB5N_T8wruzQpUCg9C3NHMsKOEA4R05tumvWgtgGWhffC9gzIUJ4aixm_-jMDE0N0l88B5XzWPLl9R8wxD1h8JiH1OejPy76k21JORy1Ow_qt" alt="ทั้งหมด" class="w-11 h-11 rounded-md object-cover shrink-0 bg-light-surface-container-lowest" data-stitch-original-src="ffbea41d79140586===../../uploads/logo1-4aa952.jpg">
+            <div class="min-w-0">
+              <p class="font-label text-label-md truncate">ทั้งหมด</p>
+              <p class="font-mono text-mono-sm opacity-90 truncate">ทุกหมวดสินค้า</p>
+            </div>
+          </button>
+
+          <button type="button" onclick="selectProduct(&#39;ขายชิ้นส่วนไก่สด (อก/สันใน/น่อง)&#39;)" data-product="ขายชิ้นส่วนไก่สด (อก/สันใน/น่อง)" class="flex items-center gap-gutter-sm p-2 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary text-left transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDdYFKlzehTF8yrjWYrvAUa7azzjYbjy5gWhehjVeCfBsJZqtq4iqtLKuTxGSvD3F3IsOW7AWf_HEyBmnVPtf1NYhscbJr98klD0-TcXB2YfUVpc3Ce5ay8MGv7NhhpUoXxJWX21GZIRDzHUkoaMa-Jl9SZI7NhWAZ-bo3R9TeyrEmjZ2VcBOhYTdOrrDfSQMlUQZook40lzUHNDyHBBzjxJqywiD7uyaibBQQI3TD2so6FxjHz8esWnrLT" alt="สะโพก อก สันใน" class="w-11 h-11 rounded-md object-cover shrink-0" data-stitch-original-src="69460802d6af7824===../../uploads/product-3_0-1eb89d.jpg">
+            <div class="min-w-0">
+              <p class="font-label text-label-md truncate">อก / สันใน / สะโพก</p>
+              <p class="font-mono text-mono-sm text-light-primary tabular-nums truncate">฿74–93/กก.</p>
+            </div>
+          </button>
+
+          <button type="button" onclick="selectProduct(&#39;ขายปีกไก่ (ปีกเต็ม/ปีกกลาง/ปีกบน)&#39;)" data-product="ขายปีกไก่ (ปีกเต็ม/ปีกกลาง/ปีกบน)" class="flex items-center gap-gutter-sm p-2 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary text-left transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrArWCt4UmhuWfVgzz7ZvQJlnzbjkAgw8XBlRndwvQtgpEe1X6ArbUxoWcG4kI_GkN6_mayZSyLC7jip-FpoxB8fPCHl5jD4lc7ituCoozRiiXcG--N7WI06zwdJjIRS899u8XNVet8a7unrWBHZ2BHYalqxnswUlyFBt6nu-p1klo0V8ufEZUw0XcbcYpwrS84r2yDvHaOulSt7KEp0nCZmgDUqITrR8srZNsI0W0DYW9fybjAkEvDwpKkf" alt="น่องติดสะโพก และปีกไก่" class="w-11 h-11 rounded-md object-cover shrink-0" data-stitch-original-src="8d19a1b1a9b95215===../../uploads/product-6_0-a947fe.jpg">
+            <div class="min-w-0">
+              <p class="font-label text-label-md truncate">ปีกไก่ / น่องติดสะโพก</p>
+              <p class="font-mono text-mono-sm text-light-primary tabular-nums truncate">฿79–123/กก.</p>
+            </div>
+          </button>
+
+          <button type="button" onclick="selectProduct(&#39;ขายไก่ย่างเขาสวนกวาง&#39;)" data-product="ขายไก่ย่างเขาสวนกวาง" class="flex items-center gap-gutter-sm p-2 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary text-left transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCmAyRKOVrA--MYJE3AxySpb5dIBBfJ4cb7HvfohwecW60rMzKA7so23oEmJVCC1rPgwcEtIMQVp37S1RcttYNAsO1IIZ8hWSsZS94YUTm9pDX7B4WegdXQX8DgmIQkz3H3Jj8Qs2P4Plwuc6pAQSCNZtLmMmsQ-aWBNh9qUBmU5-PJx8_z-jHozz5nGM-pXlRJ07i58xHKV2Rqg9U_uZKNzDOHJnTNOHO5yr2Qc6kAXx_aXnQb2sFtlCy4" alt="ไก่ย่างเขาสวนกวาง" class="w-11 h-11 rounded-md object-cover shrink-0" data-stitch-original-src="698f0a41b555a92b===../../uploads/product-4_0-1e0c7e.jpg">
+            <div class="min-w-0">
+              <p class="font-label text-label-md truncate">ไก่ย่างเขาสวนกวาง</p>
+              <p class="font-mono text-mono-sm text-light-primary tabular-nums truncate">฿80–120/ตัว</p>
+            </div>
+          </button>
+
+          <button type="button" onclick="selectProduct(&#39;ขายไก่ขุนไหว้เจ้าแช่แข็ง&#39;)" data-product="ขายไก่ขุนไหว้เจ้าแช่แข็ง" class="flex items-center gap-gutter-sm p-2 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary text-left transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCCfD3mYaJ5LqgbOdlSpBzVIHhBrGCZVQFnnSMEfensRV3P9CsZnixOlSlOBRjEWBxowXYhMDaLhm9NzF9UcoQzgDpzqn_C1wcxxtF7wSJnPPawlfkkLfKv_tq0q5eB98z30KEk1o9vMqmZSQT0P7DT8JTpAmHN-f2LaQ_no0NqpCn2oWjeCx-tMzpvTT6TBltzCpUAOkJIoCOe6vyThmZWj7wDkPJfG4SNNeCF7JrgHm6c3M0YwIG4st9-" alt="ไก่ขุนไหว้เจ้าแช่แข็ง" class="w-11 h-11 rounded-md object-cover shrink-0" data-stitch-original-src="9a32458040b35bcc===../../uploads/product-1_0-303b22.jpg">
+            <div class="min-w-0">
+              <p class="font-label text-label-md truncate">ไก่ขุนไหว้เจ้า</p>
+              <p class="font-mono text-mono-sm text-light-primary tabular-nums truncate">฿85/กก.</p>
+            </div>
+          </button>
+
+          <button type="button" onclick="selectProduct(&#39;ขายโครงไก่/ขาซี/เครื่องใน&#39;)" data-product="ขายโครงไก่/ขาซี/เครื่องใน" class="flex items-center gap-gutter-sm p-2 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary text-left transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAUD9Sh3UnJOUi5czQST_DFJ4yvBIRtXcFV0kiLgcGIg37RY8SECaWOOhEyx_FStg77lvlX2Sx8bo2SQxitynJIfeWTlxOP52ITJjN5DN3mvdsqWYbXHcNk1wiJ8FhLgXDjPZZgjBOX9XvgUg13cgiKX6kD-xF03NqFTcBqtX7Q6JPEKbcdMgD9IrDzGT7FWhQqxH8qSR9z6cO7lv86-RTy787Jo5PC8szPHX83gS_eFV1owp-iSFDevVxP" alt="เครื่องในผ่า ขาซี โครงไก่" class="w-11 h-11 rounded-md object-cover shrink-0" data-stitch-original-src="d5c8e8e245b25ae6===../../uploads/product-2_0-8fcce7.jpg">
+            <div class="min-w-0">
+              <p class="font-label text-label-md truncate">เครื่องใน / ขาซี / โครง</p>
+              <p class="font-mono text-mono-sm text-light-primary tabular-nums truncate">฿20–65/กก.</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md sm:px-gutter-lg py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Page Title & Quick Action Bar -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+        <div>
+          <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">สรุปภาพรวมการเงิน</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            ข้อมูลบันทึกอัตโนมัติในเครื่องและพร้อมซิงค์ไปยัง Firebase (<span class="font-mono text-mono-sm text-light-primary">cmii-project</span>)
+          </p>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="syncToFirebase()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded-md bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg hover:bg-brand-yellow transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">sync</span>
+            <span data-design-text-token="label-lg">ซิงค์ Firebase</span>
+          </button>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="scrollToForm()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_circle</span>
+            <span data-design-text-token="label-lg">เพิ่มรายการใหม่</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Sync / Feedback Banner -->
+      <div id="sync-banner" class="hidden rounded-md p-gutter-md border text-body-sm"></div>
+
+      <!-- 4 Summary KPI Cards -->
+      <section aria-label="สรุปยอดเงิน" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+        <!-- Today Income -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <header class="flex items-center justify-between">
+            <h3 class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">รายรับวันนี้</h3>
+            <span class="w-9 h-9 rounded-full bg-success-container text-on-success-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">trending_up</span>
+            </span>
+          </header>
+          <div>
+            <p id="kpi-today-income" class="font-headline text-headline-md text-success tabular-nums" data-design-text-token="headline-md">฿0.00</p>
+            <p id="kpi-today-date" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">ประจำวันนี้</p>
+          </div>
+        </article>
+
+        <!-- Today Expense -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <header class="flex items-center justify-between">
+            <h3 class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">รายจ่ายวันนี้</h3>
+            <span class="w-9 h-9 rounded-full bg-light-error-container text-light-on-error-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">trending_down</span>
+            </span>
+          </header>
+          <div>
+            <p id="kpi-today-expense" class="font-headline text-headline-md text-light-error tabular-nums" data-design-text-token="headline-md">฿0.00</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">ค่าวัตถุดิบและค่าใช้จ่ายวันนี้</p>
+          </div>
+        </article>
+
+        <!-- Month Total -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <header class="flex items-center justify-between">
+            <h3 class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">ยอดรวมเดือนนี้</h3>
+            <span class="w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+            </span>
+          </header>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between text-body-sm">
+              <span class="text-light-on-surface-variant" data-design-text-token="body-sm">รายรับเดือนนี้</span>
+              <span id="kpi-month-income" class="font-label text-label-lg text-success tabular-nums" data-design-text-token="label-lg">฿0.00</span>
+            </div>
+            <div class="flex items-center justify-between text-body-sm">
+              <span class="text-light-on-surface-variant" data-design-text-token="body-sm">รายจ่ายเดือนนี้</span>
+              <span id="kpi-month-expense" class="font-label text-label-lg text-light-error tabular-nums" data-design-text-token="label-lg">฿0.00</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Net Profit / Loss -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <header class="flex items-center justify-between">
+            <h3 id="kpi-profit-label" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">กำไรสุทธิเดือนนี้</h3>
+            <span class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance_wallet</span>
+            </span>
+          </header>
+          <div>
+            <p id="kpi-net-profit" class="font-headline text-headline-md text-success tabular-nums" data-design-text-token="headline-md">+฿0.00</p>
+            <p id="kpi-profit-sub" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">รายรับหักรายจ่ายประจำเดือน</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Main 12-Col Grid: 7-Day Bar Chart + Add Transaction Form -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+        <!-- 7-Day Income/Expense Bar Chart (7 cols) -->
+        <section class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+            <div>
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">กราฟแท่งสรุปรายรับรายจ่าย 7 วันล่าสุด</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">เปรียบเทียบยอดรายรับและรายจ่ายรายวันย้อนหลัง 7 วัน</p>
+            </div>
+            <div class="flex items-center gap-gutter-md text-label-md">
+              <span class="inline-flex items-center gap-gutter-xs">
+                <span class="w-3 h-3 rounded-sm bg-success"></span>
+                <span data-design-text-token="label-md">รายรับ</span>
+              </span>
+              <span class="inline-flex items-center gap-gutter-xs">
+                <span class="w-3 h-3 rounded-sm bg-light-primary"></span>
+                <span data-design-text-token="label-md">รายจ่าย</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Chart Container -->
+          <div id="chart-7days" class="w-full pt-gutter-md pb-gutter-xs">
+            <!-- Rendered dynamically by JS -->
+          </div>
+        </section>
+
+        <!-- Add Transaction Form (5 cols) -->
+        <section id="add-form-section" class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">บันทึกรายการใหม่</h3>
+            <span class="px-gutter-sm py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">เก็บในเครื่อง + Firebase</span>
+          </div>
+
+          <form id="tx-form" onsubmit="handleAddTransaction(event)" class="flex flex-col gap-gutter-md">
+            <!-- Type Toggle -->
+            <div class="grid grid-cols-2 gap-gutter-sm p-1 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+              <button type="button" id="type-btn-income" onclick="setTxType(&#39;income&#39;)" class="py-2 rounded-sm font-label text-label-lg bg-success text-on-success transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">รายรับ (+)</span>
+              </button>
+              <button type="button" id="type-btn-expense" onclick="setTxType(&#39;expense&#39;)" class="py-2 rounded-sm font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">รายจ่าย (-)</span>
+              </button>
+            </div>
+            <input type="hidden" id="tx-type" value="income">
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">วันที่</span>
+                <input id="tx-date" type="date" required class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2 text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">จำนวนเงิน (บาท)</span>
+                <input id="tx-amount" type="number" step="0.01" min="0.01" placeholder="0.00" required class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2 text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+            </div>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">หมวดหมู่</span>
+              <select id="tx-category" required class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <!-- Populated dynamically based on income/expense -->
+              </select>
+            </label>
+
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">โน้ต / รายละเอียดเพิ่มเติม</span>
+              <input id="tx-note" type="text" placeholder="เช่น ส่งลูกค้า GO WHOLESALE 800 กก." class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2 text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">save</span>
+              <span data-design-text-token="label-lg">บันทึกรายการ</span>
+            </button>
+          </form>
+        </section>
+      </div>
+
+      <!-- Transactions Table -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+          <div>
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">รายการบันทึกล่าสุด</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">แสดงรายการรายรับและรายจ่ายทั้งหมดของบริษัท สยามฟีดแอนด์ฟู้ด จำกัด</p>
+          </div>
+          <div class="flex items-center gap-gutter-xs">
+            <button type="button" onclick="setFilter(&#39;all&#39;)" id="filter-all" class="px-gutter-md py-1.5 rounded-full font-label text-label-md bg-light-primary text-light-on-primary">ทั้งหมด</button>
+            <button type="button" onclick="setFilter(&#39;income&#39;)" id="filter-income" class="px-gutter-md py-1.5 rounded-full font-label text-label-md bg-light-surface-container-low text-light-on-surface-variant hover:bg-light-surface-container">รายรับ</button>
+            <button type="button" onclick="setFilter(&#39;expense&#39;)" id="filter-expense" class="px-gutter-md py-1.5 rounded-full font-label text-label-md bg-light-surface-container-low text-light-on-surface-variant hover:bg-light-surface-container">รายจ่าย</button>
+          </div>
+        </div>
+
+        <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="overflow-x-auto border border-light-outline-variant rounded-lg">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+              <tr>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">วันที่</span></th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">ประเภท</span></th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">หมวดหมู่</span></th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">โน้ต</span></th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant text-right"><span data-design-text-token="label-md">จำนวนเงิน</span></th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant text-center"><span data-design-text-token="label-md">จัดการ</span></th>
+              </tr>
+            </thead>
+            <tbody id="tx-table-body" class="divide-y divide-light-outline-variant">
+              <!-- Populated dynamically by JS -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="w-full py-gutter-md px-gutter-md text-center text-body-sm text-light-on-surface-variant border-t border-light-outline-variant bg-light-surface-container-low">
+      <p data-design-text-token="body-sm">บริษัท สยามฟีดแอนด์ฟู้ด จำกัด (ไก่นำโชค) • ข้อมูลบันทึกในเครื่องและซิงค์ Firebase: cmii-project</p>
+    </footer>
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'sff_transactions_v1';
+    const USER_KEY = 'sff_current_user_v1';
+    const CONFIG_KEY = 'sff_firebase_config_v1';
+
+    const CATEGORIES = {
+      income: [
+        'ขายชิ้นส่วนไก่สด (อก/สันใน/น่อง)',
+        'ขายปีกไก่ (ปีกเต็ม/ปีกกลาง/ปีกบน)',
+        'ขายไก่ย่างเขาสวนกวาง',
+        'ขายไก่ขุนไหว้เจ้าแช่แข็ง',
+        'ขายโครงไก่/ขาซี/เครื่องใน',
+        'รายรับอื่นๆ'
+      ],
+      expense: [
+        'ซื้อวัตถุดิบไก่สด/ไก่ชำแหละ',
+        'ค่าบรรจุภัณฑ์/ถุง 5 กก.',
+        'ค่าขนส่งรถห้องเย็น',
+        'ค่าแรงพนักงาน/ค่าล่วงเวลา',
+        'ค่าน้ำ/ค่าไฟ/ห้องเย็น',
+        'ค่าการตลาด/โปรโมชั่น',
+        'รายจ่ายอื่นๆ'
+      ]
+    };
+
+    let currentFilter = 'all';
+    let selectedProduct = 'all';
+
+    function selectProduct(prod) {
+      selectedProduct = prod;
+      document.querySelectorAll('#product-menu-bar button').forEach(btn => {
+        const isActive = btn.getAttribute('data-product') === prod;
+        btn.className = isActive
+          ? 'flex items-center gap-gutter-sm p-2 rounded-lg border-2 border-light-primary bg-light-primary text-light-on-primary text-left transition-colors duration-state-change'
+          : 'flex items-center gap-gutter-sm p-2 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary text-left transition-colors duration-state-change';
+        const priceEl = btn.querySelector('p:last-child');
+        if (priceEl) {
+          priceEl.className = isActive
+            ? 'font-mono text-mono-sm opacity-90 tabular-nums truncate'
+            : 'font-mono text-mono-sm text-light-primary tabular-nums truncate';
+        }
+      });
+      if (prod !== 'all') {
+        setTxType('income');
+        const sel = document.getElementById('tx-category');
+        if (sel) sel.value = prod;
+      }
+      renderAll();
+    }
+
+    function safeGet(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function safeSet(key, val) {
+      try {
+        localStorage.setItem(key, JSON.stringify(val));
+      } catch (e) {}
+    }
+
+    function isoOffset(daysOffset) {
+      const d = new Date();
+      d.setDate(d.getDate() + daysOffset);
+      return d.toISOString().slice(0, 10);
+    }
+
+    function getSeedData() {
+      return [
+        { id: 'tx-1', date: isoOffset(0), type: 'income', category: 'ขายชิ้นส่วนไก่สด (อก/สันใน/น่อง)', amount: 42500, note: 'ส่งรอบเช้า GO WHOLESALE (อกลอกหนัง 500 กก.)' },
+        { id: 'tx-2', date: isoOffset(0), type: 'expense', category: 'ค่าขนส่งรถห้องเย็น', amount: 4800, note: 'ค่าน้ำมันรถห้องเย็นสายบางใหญ่-นนทบุรี' },
+        { id: 'tx-3', date: isoOffset(-1), type: 'income', category: 'ขายปีกไก่ (ปีกเต็ม/ปีกกลาง/ปีกบน)', amount: 36900, note: 'ปีกกลาง 5KG/ถุง ราคา 123 บ./กก.' },
+        { id: 'tx-4', date: isoOffset(-1), type: 'expense', category: 'ซื้อวัตถุดิบไก่สด/ไก่ชำแหละ', amount: 24500, note: 'รับเข้าสต็อกรอบผลิตใหม่' },
+        { id: 'tx-5', date: isoOffset(-2), type: 'income', category: 'ขายไก่ย่างเขาสวนกวาง', amount: 28400, note: 'ไก่ย่างหมักหนีบไม้ ไซส์ 7 ส่งตลาด' },
+        { id: 'tx-6', date: isoOffset(-3), type: 'expense', category: 'ค่าบรรจุภัณฑ์/ถุง 5 กก.', amount: 6200, note: 'สั่งถุงแพ็ค 5KG และลังโฟม' },
+        { id: 'tx-7', date: isoOffset(-4), type: 'income', category: 'ขายโครงไก่/ขาซี/เครื่องใน', amount: 19800, note: 'ขาซีตัดเล็บและเครื่องในผ่า' },
+        { id: 'tx-8', date: isoOffset(-5), type: 'income', category: 'ขายไก่ขุนไหว้เจ้าแช่แข็ง', amount: 51000, note: 'โปรโมชั่น 85 บ./กก. จำนวน 600 กก.' },
+        { id: 'tx-9', date: isoOffset(-5), type: 'expense', category: 'ค่าน้ำ/ค่าไฟ/ห้องเย็น', amount: 11400, note: 'ค่าไฟฟ้าห้องเย็นประจำรอบ' },
+        { id: 'tx-10', date: isoOffset(-6), type: 'income', category: 'ขายชิ้นส่วนไก่สด (อก/สันใน/น่อง)', amount: 31200, note: 'น่องติดสะโพกคัดไซส์ M/L' }
+      ];
+    }
+
+    function loadTransactions() {
+      const saved = safeGet(STORAGE_KEY, null);
+      if (saved && Array.isArray(saved) && saved.length > 0) return saved;
+      const seed = getSeedData();
+      safeSet(STORAGE_KEY, seed);
+      return seed;
+    }
+
+    function formatTHB(num) {
+      return '฿' + Number(num).toLocaleString('th-TH', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    }
+
+    function formatThaiDate(iso) {
+      if (!iso) return '-';
+      const months = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.'];
+      const parts = iso.split('-');
+      if (parts.length !== 3) return iso;
+      const y = parseInt(parts[0], 10) + 543;
+      const m = months[parseInt(parts[1], 10) - 1] || '';
+      const d = parseInt(parts[2], 10);
+      return `${d} ${m} ${y}`;
+    }
+
+    function setTxType(type) {
+      document.getElementById('tx-type').value = type;
+      const incBtn = document.getElementById('type-btn-income');
+      const expBtn = document.getElementById('type-btn-expense');
+      if (type === 'income') {
+        incBtn.className = 'py-2 rounded-sm font-label text-label-lg bg-success text-on-success transition-colors duration-state-change';
+        expBtn.className = 'py-2 rounded-sm font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change';
+      } else {
+        expBtn.className = 'py-2 rounded-sm font-label text-label-lg bg-light-primary text-light-on-primary transition-colors duration-state-change';
+        incBtn.className = 'py-2 rounded-sm font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change';
+      }
+      const sel = document.getElementById('tx-category');
+      sel.innerHTML = CATEGORIES[type].map(c => `<option value="${c}">${c}</option>`).join('');
+    }
+
+    function setFilter(f) {
+      currentFilter = f;
+      ['all', 'income', 'expense'].forEach(k => {
+        const btn = document.getElementById('filter-' + k);
+        btn.className = (k === f)
+          ? 'px-gutter-md py-1.5 rounded-full font-label text-label-md bg-light-primary text-light-on-primary'
+          : 'px-gutter-md py-1.5 rounded-full font-label text-label-md bg-light-surface-container-low text-light-on-surface-variant hover:bg-light-surface-container';
+      });
+      renderAll();
+    }
+
+    function handleAddTransaction(e) {
+      e.preventDefault();
+      const date = document.getElementById('tx-date').value;
+      const type = document.getElementById('tx-type').value;
+      const category = document.getElementById('tx-category').value;
+      const amount = parseFloat(document.getElementById('tx-amount').value);
+      const note = document.getElementById('tx-note').value.trim();
+
+      if (!date || isNaN(amount) || amount <= 0) return;
+
+      const list = loadTransactions();
+      const newItem = {
+        id: 'tx-' + Date.now(),
+        date,
+        type,
+        category,
+        amount,
+        note: note || '-'
+      };
+      list.unshift(newItem);
+      safeSet(STORAGE_KEY, list);
+
+      document.getElementById('tx-amount').value = '';
+      document.getElementById('tx-note').value = '';
+      renderAll();
+      showBanner('บันทึกรายการลงเครื่องเรียบร้อยแล้ว (' + category + ')', false);
+    }
+
+    function deleteTransaction(id) {
+      const list = loadTransactions().filter(t => t.id !== id);
+      safeSet(STORAGE_KEY, list);
+      renderAll();
+    }
+
+    function renderKPIs(list) {
+      const today = isoOffset(0);
+      const monthPrefix = today.slice(0, 7);
+
+      let todayInc = 0, todayExp = 0, monthInc = 0, monthExp = 0;
+      list.forEach(t => {
+        const amt = Number(t.amount) || 0;
+        if (t.date === today) {
+          if (t.type === 'income') todayInc += amt; else todayExp += amt;
+        }
+        if (t.date && t.date.startsWith(monthPrefix)) {
+          if (t.type === 'income') monthInc += amt; else monthExp += amt;
+        }
+      });
+
+      const net = monthInc - monthExp;
+      document.getElementById('kpi-today-income').textContent = '+' + formatTHB(todayInc);
+      document.getElementById('kpi-today-expense').textContent = '-' + formatTHB(todayExp);
+      document.getElementById('kpi-today-date').textContent = 'ประจำวันที่ ' + formatThaiDate(today);
+      document.getElementById('kpi-month-income').textContent = '+' + formatTHB(monthInc);
+      document.getElementById('kpi-month-expense').textContent = '-' + formatTHB(monthExp);
+
+      const netEl = document.getElementById('kpi-net-profit');
+      const netLbl = document.getElementById('kpi-profit-label');
+      if (net >= 0) {
+        netLbl.textContent = 'กำไรสุทธิเดือนนี้';
+        netEl.textContent = '+' + formatTHB(net);
+        netEl.className = 'font-headline text-headline-md text-success tabular-nums';
+      } else {
+        netLbl.textContent = 'ขาดทุนสุทธิเดือนนี้';
+        netEl.textContent = '-' + formatTHB(Math.abs(net));
+        netEl.className = 'font-headline text-headline-md text-light-error tabular-nums';
+      }
+    }
+
+    function render7DayChart(list) {
+      const days = [];
+      for (let i = 6; i >= 0; i--) {
+        const iso = isoOffset(-i);
+        const dObj = new Date(iso + 'T00:00:00');
+        const label = dObj.getDate() + '/' + (dObj.getMonth() + 1);
+        days.push({ iso, label, income: 0, expense: 0 });
+      }
+      list.forEach(t => {
+        const found = days.find(d => d.iso === t.date);
+        if (found) {
+          if (t.type === 'income') found.income += Number(t.amount) || 0;
+          else found.expense += Number(t.amount) || 0;
+        }
+      });
+      const maxVal = Math.max(1000, ...days.flatMap(d => [d.income, d.expense]));
+
+      const container = document.getElementById('chart-7days');
+      container.innerHTML = `
+        <div class="grid grid-cols-7 gap-gutter-sm items-end h-56 border-b border-light-outline-variant pb-2">
+          ${days.map(d => {
+            const incPct = Math.max(4, Math.round((d.income / maxVal) * 100));
+            const expPct = Math.max(4, Math.round((d.expense / maxVal) * 100));
+            return `
+              <div class="flex flex-col items-center justify-end h-full gap-gutter-xs min-w-0">
+                <div class="w-full flex items-end justify-center gap-1 h-44">
+                  <div title="รายรับ: ${formatTHB(d.income)}" class="w-3 sm:w-4 rounded-t-sm bg-success transition-all" style="height: ${d.income > 0 ? incPct : 2}%"></div>
+                  <div title="รายจ่าย: ${formatTHB(d.expense)}" class="w-3 sm:w-4 rounded-t-sm bg-light-primary transition-all" style="height: ${d.expense > 0 ? expPct : 2}%"></div>
+                </div>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums truncate max-w-full">${d.label}</span>
+              </div>
+            `;
+          }).join('')}
+        </div>
+        <div class="mt-gutter-sm flex items-center justify-between text-body-sm text-light-on-surface-variant">
+          <span>หน่วย: บาท (7 วันล่าสุด)</span>
+          <span class="tabular-nums">สูงสุด: ${formatTHB(maxVal)}</span>
+        </div>
+      `;
+    }
+
+    function renderTable(list) {
+      const filtered = currentFilter === 'all' ? list : list.filter(t => t.type === currentFilter);
+      const tbody = document.getElementById('tx-table-body');
+      if (filtered.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="6" class="px-gutter-md py-8 text-center text-body-md text-light-on-surface-variant">ยังไม่มีรายการในหมวดนี้</td></tr>`;
+        return;
+      }
+      tbody.innerHTML = filtered.map(t => {
+        const isInc = t.type === 'income';
+        return `
+          <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface tabular-nums whitespace-nowrap">${formatThaiDate(t.date)}</td>
+            <td class="px-gutter-md py-3 whitespace-nowrap">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full font-label text-label-sm ${isInc ? 'bg-success-container text-on-success-container' : 'bg-light-error-container text-light-on-error-container'}">
+                ${isInc ? 'รายรับ' : 'รายจ่าย'}
+              </span>
+            </td>
+            <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface">${t.category}</td>
+            <td class="px-gutter-md py-3 font-body text-body-sm text-light-on-surface-variant">${t.note || '-'}</td>
+            <td class="px-gutter-md py-3 font-label text-label-lg text-right tabular-nums whitespace-nowrap ${isInc ? 'text-success' : 'text-light-error'}">
+              ${isInc ? '+' : '-'}${formatTHB(t.amount)}
+            </td>
+            <td class="px-gutter-md py-3 text-center">
+              <button type="button" onclick="deleteTransaction('${t.id}')" aria-label="ลบรายการ" class="inline-flex items-center justify-center w-8 h-8 rounded-md text-light-on-surface-variant hover:bg-light-error-container hover:text-light-error transition-colors">
+                <span class="material-symbols-outlined text-title-md">delete</span>
+              </button>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function showBanner(msg, isError) {
+      const b = document.getElementById('sync-banner');
+      b.classList.remove('hidden');
+      b.className = 'rounded-md p-gutter-md border text-body-sm ' + (isError
+        ? 'bg-light-error-container border-light-error text-light-on-error-container'
+        : 'bg-success-container border-success text-on-success-container');
+      b.textContent = msg;
+      setTimeout(() => b.classList.add('hidden'), 4000);
+    }
+
+    async function syncToFirebase() {
+      const cfg = safeGet(CONFIG_KEY, { projectId: 'cmii-project', apiKey: '' });
+      if (!cfg.apiKey || typeof firebase === 'undefined') {
+        showBanner('บันทึกข้อมูลในเครื่องเรียบร้อยแล้ว (กรุณาตั้งค่า Firebase API Key ที่หน้าเข้าสู่ระบบ Gmail เพื่อซิงค์คลาวด์ cmii-project)', false);
+        return;
+      }
+      try {
+        if (!firebase.apps.length) {
+          firebase.initializeApp({
+            apiKey: cfg.apiKey,
+            authDomain: 'cmii-project.firebaseapp.com',
+            projectId: 'cmii-project',
+            appId: cfg.appId || undefined
+          });
+        }
+        const db = firebase.firestore();
+        const list = loadTransactions();
+        const batch = db.batch();
+        list.forEach(item => {
+          const ref = db.collection('siamfeed_transactions').doc(item.id);
+          batch.set(ref, item, { merge: true });
+        });
+        await batch.commit();
+        showBanner('ซิงค์ข้อมูล ' + list.length + ' รายการไปยัง Firebase (cmii-project) สำเร็จ!', false);
+      } catch (err) {
+        showBanner('เกิดข้อผิดพลาดในการซิงค์ Firebase: ' + (err.message || ''), true);
+      }
+    }
+
+    function scrollToForm() {
+      document.getElementById('add-form-section').scrollIntoView({ behavior: 'smooth' });
+      document.getElementById('tx-amount').focus();
+    }
+
+    function renderAll() {
+      const allList = loadTransactions();
+      const list = selectedProduct === 'all' ? allList : allList.filter(t => t.category === selectedProduct);
+      renderKPIs(list);
+      render7DayChart(list);
+      renderTable(list);
+    }
+
+    const DASH_I18N = {
+      th: { companyName: 'บริษัท สยามฟีดแอนด์ฟู้ด จำกัด', appSubtitle: 'บัญชีรายรับ-รายจ่าย ไก่นำโชค', navSummary: 'หน้าสรุป', navOrder: 'เลือกซื้อสินค้า', navQuote: 'ใบเสนอราคา', navGmail: 'บัญชี Gmail' },
+      en: { companyName: 'Siam Feed & Food Co., Ltd.', appSubtitle: 'Income & Expense • Kai Num Chok', navSummary: 'Summary', navOrder: 'Order Products', navQuote: 'Quotation', navGmail: 'Gmail Account' },
+      my: { companyName: 'Siam Feed & Food Co., Ltd.', appSubtitle: 'ဝင်ငွေနှင့် ထွက်ငွေစာရင်း • Kai Num Chok', navSummary: 'အကျဉ်းချုပ်', navOrder: 'ကုန်ပစ္စည်းမှာယူရန်', navQuote: 'ဈေးနှုန်းကမ်းလှမ်းလွှာ', navGmail: 'Gmail အကောင့်' }
+    };
+
+    function setDashLang(lang) {
+      safeSet('sff_lang_v1', lang);
+      document.querySelectorAll('[data-dlang]').forEach(b => {
+        b.className = b.getAttribute('data-dlang') === lang
+          ? 'px-2 py-1 rounded-sm font-label text-label-sm bg-light-secondary-container text-light-on-secondary-container'
+          : 'px-2 py-1 rounded-sm font-label text-label-sm text-light-on-primary';
+      });
+      const dict = DASH_I18N[lang] || DASH_I18N.th;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.getAttribute('data-i18n');
+        if (dict[k]) el.textContent = dict[k];
+      });
+    }
+
+    (function init() {
+      const user = safeGet(USER_KEY, null);
+      if (user && user.email) {
+        document.getElementById('header-user-email').textContent = user.email;
+      }
+      document.getElementById('tx-date').value = isoOffset(0);
+      setTxType('income');
+      setDashLang(safeGet('sff_lang_v1', 'th'));
+      renderAll();
+    })();
+  </script>
+
+
+</body></html>
