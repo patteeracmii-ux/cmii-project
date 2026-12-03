@@ -1,20 +1,20 @@
+import logoImg from '../assets/images/kai_num_chok_logo_1796286066423.jpg';
+import breastFilletImg from '../assets/images/chicken_breast_fillet_1796286066511.jpg';
+import wingsQuartersImg from '../assets/images/chicken_wings_quarters_1796286067492.jpg';
+import grilledChickenImg from '../assets/images/khao_suan_kwang_grilled_1796286068604.jpg';
+import frozenWholeImg from '../assets/images/frozen_whole_chicken_1796286067330.jpg';
+import offalCarcassImg from '../assets/images/chicken_offal_carcass_1796286067325.jpg';
 import { CustomerBill, Product, ProductMenuItem, QuoteItem, Transaction } from '../types';
 import { isoOffset } from '../utils/format';
 
-export const LOGO_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrDUqZuLqrsPmwOsXJ4W1jj8PoIKb8JV5wXm7s-kb29YtLhERgs0D0Rst1bU5GGrKV5DnuNtgVfdIq36X9Dh8OahQV0rUG6Hhoez9X1P-ViV_zNAyKvAYOEv90bsvU2uZdlAYbKtdJsKn01TB5N_T8wruzQpUCg9C3NHMsKOEA4R05tumvWgtgGWhffC9gzIUJ4aixm_-jMDE0N0l88B5XzWPLl9R8wxD1h8JiH1OejPy76k21JORy1Ow_qt';
+export const LOGO_URL = logoImg;
 
 export const PRODUCT_IMAGES = {
-  breastAndFillet:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDdYFKlzehTF8yrjWYrvAUa7azzjYbjy5gWhehjVeCfBsJZqtq4iqtLKuTxGSvD3F3IsOW7AWf_HEyBmnVPtf1NYhscbJr98klD0-TcXB2YfUVpc3Ce5ay8MGv7NhhpUoXxJWX21GZIRDzHUkoaMa-Jl9SZI7NhWAZ-bo3R9TeyrEmjZ2VcBOhYTdOrrDfSQMlUQZook40lzUHNDyHBBzjxJqywiD7uyaibBQQI3TD2so6FxjHz8esWnrLT',
-  wingsAndLegQuarter:
-    'https://lh3.googleusercontent.com/aida/ALJJyrArWCt4UmhuWfVgzz7ZvQJlnzbjkAgw8XBlRndwvQtgpEe1X6ArbUxoWcG4kI_GkN6_mayZSyLC7jip-FpoxB8fPCHl5jD4lc7ituCoozRiiXcG--N7WI06zwdJjIRS899u8XNVet8a7unrWBHZ2BHYalqxnswUlyFBt6nu-p1klo0V8ufEZUw0XcbcYpwrS84r2yDvHaOulSt7KEp0nCZmgDUqITrR8srZNsI0W0DYW9fybjAkEvDwpKkf',
-  grilledChicken:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCmAyRKOVrA--MYJE3AxySpb5dIBBfJ4cb7HvfohwecW60rMzKA7so23oEmJVCC1rPgwcEtIMQVp37S1RcttYNAsO1IIZ8hWSsZS94YUTm9pDX7B4WegdXQX8DgmIQkz3H3Jj8Qs2P4Plwuc6pAQSCNZtLmMmsQ-aWBNh9qUBmU5-PJx8_z-jHozz5nGM-pXlRJ07i58xHKV2Rqg9U_uZKNzDOHJnTNOHO5yr2Qc6kAXx_aXnQb2sFtlCy4',
-  wholeFrozenChicken:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCCfD3mYaJ5LqgbOdlSpBzVIHhBrGCZVQFnnSMEfensRV3P9CsZnixOlSlOBRjEWBxowXYhMDaLhm9NzF9UcoQzgDpzqn_C1wcxxtF7wSJnPPawlfkkLfKv_tq0q5eB98z30KEk1o9vMqmZSQT0P7DT8JTpAmHN-f2LaQ_no0NqpCn2oWjeCx-tMzpvTT6TBltzCpUAOkJIoCOe6vyThmZWj7wDkPJfG4SNNeCF7JrgHm6c3M0YwIG4st9-',
-  offalAndCarcass:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAUD9Sh3UnJOUi5czQST_DFJ4yvBIRtXcFV0kiLgcGIg37RY8SECaWOOhEyx_FStg77lvlX2Sx8bo2SQxitynJIfeWTlxOP52ITJjN5DN3mvdsqWYbXHcNk1wiJ8FhLgXDjPZZgjBOX9XvgUg13cgiKX6kD-xF03NqFTcBqtX7Q6JPEKbcdMgD9IrDzGT7FWhQqxH8qSR9z6cO7lv86-RTy787Jo5PC8szPHX83gS_eFV1owp-iSFDevVxP',
+  breastAndFillet: breastFilletImg,
+  wingsAndLegQuarter: wingsQuartersImg,
+  grilledChicken: grilledChickenImg,
+  wholeFrozenChicken: frozenWholeImg,
+  offalAndCarcass: offalCarcassImg,
 };
 
 export const CATEGORIES = {
